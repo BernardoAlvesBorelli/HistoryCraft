@@ -1,0 +1,13 @@
+{
+  "itemGroup.historycraft": "Example Mod Tab",
+  "block.historycraft.example_block": "Example Block",
+  "item.historycraft.example_item": "Example Item",
+
+  "historycraft.configuration.title": "HistoryCraft Configs",
+  "historycraft.configuration.section.historycraft.common.toml": "HistoryCraft Configs",
+  "historycraft.configuration.section.historycraft.common.toml.title": "HistoryCraft Configs",
+  "historycraft.configuration.items": "Item List",
+  "historycraft.configuration.logDirtBlock": "Log Dirt Block",
+  "historycraft.configuration.magicNumberIntroduction": "Magic Number Text",
+  "historycraft.configuration.magicNumber": "Magic Number"
+}
